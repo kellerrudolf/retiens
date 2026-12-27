@@ -2,7 +2,7 @@
 
 Un petit outil pour travailler sa mémoire, avec cinq exercices courts.
 
-**Essayer : https://rudolfkeller81-cloud.github.io/retiens/**
+**Essayer : https://kellerrudolf.github.io/retiens/**
 
 ![L'exercice de la grille : des cases blanches à retenir](capture.png)
 
